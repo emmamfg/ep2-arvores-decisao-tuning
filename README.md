@@ -3,7 +3,7 @@
 **Autor:** Emmanuel Magalhães Figueiredo  
 **Instituição:** Universidade Federal de Minas Gerais (UFMG) — Ciência de Dados  
 
-> **[Acesse o notebook completo renderizado em HTML (com código e gráficos)](https://emmamfg.github.io/ep2-arvores-decisao-tuning/)**
+> **[Acesse o notebook completo renderizado em HTML (com código e gráficos)](https://emmamfg.github.io/ep2-arvores-decisao-tuning)**
 
 ---
 
